@@ -1,0 +1,37 @@
+Objet : Proposition – Espace virtuel interactif pour les cours en distanciel
+
+
+Bonjour Monsieur Lunetta,
+Bonjour Madame Imad,
+Bonjour Madame Delahaye,
+
+Je me permets de vous écrire pour vous présenter un outil que j'ai mis en place dans le cadre de l'enseignement à distance.
+
+J'ai développé et déployé un espace virtuel en ligne, destiné aux élèves et aux enseignants du LFI Dubai, basé sur la plateforme open source WorkAdventure. Il s'agit d'un environnement 2D interactif dans lequel les utilisateurs se déplacent avec un avatar et peuvent lancer des visioconférences simplement en se rapprochant les uns des autres, à la manière d'un campus virtuel.
+
+L'espace est accessible ici (version de test) :
+https://play.workadventu.re/_/global/salah6042.github.io/lfi-dubai-aflec/my-map/map-3.json
+
+Le lien est actuellement public. Il est tout à fait possible d'améliorer l'URL par la suite, par exemple via un sous-domaine du site du LFI Dubai.
+
+J'ai personnalisé l'environnement en y intégrant notamment le logo de l'AFLEC. Le projet est documenté ici :
+https://github.com/salah6042/lfi-dubai-aflec/tree/main
+
+
+Cas d'utilisation envisagés :
+
+1. Activités pédagogiques de groupe
+   Les enseignants pourraient utiliser cet espace pour organiser des activités collaboratives avec leurs élèves : travaux en petits groupes, ateliers, restitutions… L'aspect visuel et interactif de la plateforme apporte une dimension plus engageante qu'une simple visioconférence classique. C'est, à mon sens, l'usage le plus pertinent.
+
+2. Temps de pause et socialisation
+   Les élèves pourraient également s'y retrouver informellement pendant les temps de pause, pour échanger et maintenir le lien social. J'ai conscience que les prochaines semaines impliqueront déjà un temps d'écran important, mais cet espace pourrait justement offrir un cadre plus détendu et convivial pour retrouver leurs camarades, différent d'un cours en visio.
+
+
+Je reste à votre disposition pour vous faire une démonstration ou échanger sur les possibilités d'intégration dans le dispositif de continuité pédagogique.
+
+Bien cordialement,
+
+M. Salah
+Professeur de Technologie, SNT, NSI
+Animateur du club de programmation
+LFI Dubai – AFLEC
